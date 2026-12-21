@@ -2,7 +2,7 @@
    FOR FUN — PS5 skin for GamePad Viewer (https://gamepadviewer.com/)
    Use:  https://gamepadviewer.com/?p=1&css=[RAW URL OF THIS FILE]
 
-   BEFORE UPLOADING: find-and-replace  https://YOUR-HOST/
+   BEFORE UPLOADING: find-and-replace  https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/
    with the folder URL where your PNGs live (keep the slash at the end).
 
    HOW THIS FILE IS LAID OUT
@@ -17,10 +17,10 @@
 /* ---------- Canvas: layers stack top-to-bottom (first = on top) ---------- */
 .controller.custom{
     background:
-        url(https://YOUR-HOST/ps5_labels.png),
-        url(https://YOUR-HOST/ps5_dpad_rest.png),
-        url(https://YOUR-HOST/ps5_shell.png),
-        url(https://YOUR-HOST/ps5_base.png);
+        url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_labels.png),
+        url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_dpad_rest.png),
+        url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_shell.png),
+        url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_base.png);
     background-repeat: no-repeat;
     width: 1447px;
     height: 1087px;
@@ -49,47 +49,47 @@
 /* ---------- L2 / R2 (the site fades these in as you squeeze) ---------- */
 .custom .trigger{ opacity: 0; }
 .custom .trigger.left { left: 245px;  top: 57px; width: 123px; height: 70px;
-    background-image: url(https://YOUR-HOST/ps5_l2.png); }
+    background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_l2.png); }
 .custom .trigger.right{ left: 1079px; top: 57px; width: 124px; height: 69px;
-    background-image: url(https://YOUR-HOST/ps5_r2.png); }
+    background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_r2.png); }
 
 /* ---------- L1 / R1 ---------- */
 .custom .bumper{ width: 195px; height: 74px; opacity: 0; transform: none; }
 .custom .bumper.pressed{ opacity: 1; }
-.custom .bumper.left { left: 199px;  top: 114px; background-image: url(https://YOUR-HOST/ps5_lb.png); }
-.custom .bumper.right{ left: 1055px; top: 114px; background-image: url(https://YOUR-HOST/ps5_rb.png); }
+.custom .bumper.left { left: 199px;  top: 114px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_lb.png); }
+.custom .bumper.right{ left: 1055px; top: 114px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_rb.png); }
 
 /* ---------- Create / Options ---------- */
 .custom .back, .custom .start{ height: 64px; opacity: 0; }
 .custom .back.pressed, .custom .start.pressed{ opacity: 1; }
-.custom .back { left: 382px;  top: 210px; width: 40px; background-image: url(https://YOUR-HOST/ps5_view.png); }
-.custom .start{ left: 1025px; top: 210px; width: 37px; background-image: url(https://YOUR-HOST/ps5_menu.png); }
+.custom .back { left: 382px;  top: 210px; width: 40px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_view.png); }
+.custom .start{ left: 1025px; top: 210px; width: 37px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_menu.png); }
 
 /* ---------- Face buttons: white symbol on top of pink disc ---------- */
 .custom .button{ width: 87px; height: 87px; opacity: 0; }
 .custom .button.pressed{ opacity: 1; }
 .custom .a{ left: 1111px; top: 429px;
-    background-image: url(https://YOUR-HOST/ps5_a_label.png), url(https://YOUR-HOST/ps5_a.png); }
+    background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_a_label.png), url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_a.png); }
 .custom .b{ left: 1213px; top: 337px;
-    background-image: url(https://YOUR-HOST/ps5_b_label.png), url(https://YOUR-HOST/ps5_b.png); }
+    background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_b_label.png), url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_b.png); }
 .custom .x{ left: 1014px; top: 336px;
-    background-image: url(https://YOUR-HOST/ps5_x_label.png), url(https://YOUR-HOST/ps5_x.png); }
+    background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_x_label.png), url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_x.png); }
 .custom .y{ left: 1113px; top: 242px;
-    background-image: url(https://YOUR-HOST/ps5_y_label.png), url(https://YOUR-HOST/ps5_y.png); }
+    background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_y_label.png), url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_y.png); }
 
 /* ---------- D-pad (cyan pads are always shown by ps5_dpad_rest.png;
               a pressed pad turns white and glows — change the filter to taste) ---------- */
 .custom .face{ opacity: 0; }
 .custom .face.pressed{ opacity: 1; filter: brightness(0) invert(1) drop-shadow(0 0 8px #00ffff); }
-.custom .face.up   { left: 249px; top: 266px; width: 79px; height: 91px; background-image: url(https://YOUR-HOST/ps5_up.png); }
-.custom .face.down { left: 248px; top: 399px; width: 80px; height: 93px; background-image: url(https://YOUR-HOST/ps5_down.png); }
-.custom .face.left { left: 171px; top: 343px; width: 98px; height: 77px; background-image: url(https://YOUR-HOST/ps5_left.png); }
-.custom .face.right{ left: 311px; top: 342px; width: 92px; height: 76px; background-image: url(https://YOUR-HOST/ps5_right.png); }
+.custom .face.up   { left: 249px; top: 266px; width: 79px; height: 91px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_up.png); }
+.custom .face.down { left: 248px; top: 399px; width: 80px; height: 93px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_down.png); }
+.custom .face.left { left: 171px; top: 343px; width: 98px; height: 77px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_left.png); }
+.custom .face.right{ left: 311px; top: 342px; width: 92px; height: 76px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_right.png); }
 
 /* ---------- Sticks (the site moves them itself — don't add transform here).
               Clicking L3/R3 adds a ring on top of the cap. ---------- */
 .custom .stick{ width: 170px; height: 170px; }
-.custom .stick.left { left: 415px; top: 483px; background-image: url(https://YOUR-HOST/ps5_left_cap.png); }
-.custom .stick.right{ left: 862px; top: 483px; background-image: url(https://YOUR-HOST/ps5_right_cap.png); }
-.custom .stick.left.pressed { background-image: url(https://YOUR-HOST/ps5_left_click.png),  url(https://YOUR-HOST/ps5_left_cap.png); }
-.custom .stick.right.pressed{ background-image: url(https://YOUR-HOST/ps5_right_click.png), url(https://YOUR-HOST/ps5_right_cap.png); }
+.custom .stick.left { left: 415px; top: 483px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_left_cap.png); }
+.custom .stick.right{ left: 862px; top: 483px; background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_right_cap.png); }
+.custom .stick.left.pressed { background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_left_click.png),  url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_left_cap.png); }
+.custom .stick.right.pressed{ background-image: url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_right_click.png), url(https://cdn.jsdelivr.net/gh/tashamacx/FOR-FUN-PS5@main/ps5_right_cap.png); }
